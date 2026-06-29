@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rust UZ - Privacy Policy</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #0f172a;
+            padding: 20px 0;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 30px;
+            background-color: white;
+            min-height: 100vh;
+            border-radius: 8px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+        }
+        h1 {
+            color: #1e293b;
+            margin-bottom: 10px;
+            font-size: 2.4em;
+            letter-spacing: -0.5px;
+        }
+        h2 {
+            color: #334155;
+            margin-top: 32px;
+            margin-bottom: 15px;
+            font-size: 1.6em;
+            border-bottom: 2px solid #f97316;
+            padding-bottom: 8px;
+        }
+        h3 {
+            color: #475569;
+            margin-top: 22px;
+            margin-bottom: 10px;
+            font-size: 1.25em;
+        }
+        p {
+            margin-bottom: 15px;
+            text-align: justify;
+            color: #334155;
+        }
+        ul {
+            margin-left: 25px;
+            margin-bottom: 18px;
+        }
+        li {
+            margin-bottom: 8px;
+            color: #334155;
+        }
+        strong {
+            color: #0f172a;
+        }
+        .last-updated {
+            color: #64748b;
+            font-style: italic;
+            margin-bottom: 30px;
+            font-size: 0.95em;
+        }
+        hr {
+            margin: 35px 0;
+            border: none;
+            border-top: 1px solid #e2e8f0;
+        }
+        code {
+            background-color: #f1f5f9;
+            color: #ea580c;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-family: 'JetBrains Mono', 'Courier New', Courier, monospace;
+            font-size: 0.9em;
+        }
+        .badge {
+            display: inline-block;
+            background-color: #fff7ed;
+            color: #c2410c;
+            border: 1px solid #fed7aa;
+            padding: 4px 10px;
+            border-radius: 20px;
+            font-size: 0.85em;
+            font-weight: 600;
+            margin-bottom: 15px;
+        }
+        .language-switch {
+            display: flex;
+            gap: 12px;
+            margin-bottom: 35px;
+            border-bottom: 1px solid #e2e8f0;
+            padding-bottom: 20px;
+        }
+        .language-switch a {
+            padding: 8px 20px;
+            background-color: #f1f5f9;
+            color: #475569;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: 600;
+            font-size: 0.95em;
+            transition: all 0.2s ease;
+        }
+        .language-switch a.active {
+            background-color: #f97316;
+            color: white;
+            box-shadow: 0 2px 8px rgba(249, 115, 22, 0.3);
+        }
+        .language-switch a:hover:not(.active) {
+            background-color: #e2e8f0;
+            color: #1e293b;
+        }
+        .section {
+            display: none;
+        }
+        .section.active {
+            display: block;
+            animation: fadeIn 0.3s ease;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(4px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="language-switch">
+            <a href="#" onclick="showLanguage('en'); return false;" class="active" id="btn-en">English</a>
+            <a href="#" onclick="showLanguage('uz'); return false;" id="btn-uz">O'zbek</a>
+        </div>
+
+        <!-- English Section -->
+        <div id="en" class="section active">
+            <div class="badge">🦀 Offline-First Educational App</div>
+            <h1>Privacy Policy for Rust UZ</h1>
+            <p class="last-updated"><strong>Last updated:</strong> June 28, 2026</p>
+
+            <p>Ruxsoraxon ("we", "our", or "us") operates <strong>Rust UZ</strong> (also known as RustForge) (the "Application"), a mobile application designed for learning the Rust programming language through interactive tutorials, code books, memory simulations (Ownership, Borrow Checker, Stack & Heap), and quizzes.</p>
+
+            <p>This Privacy Policy explains how our application processes information. By using Rust UZ, you agree to the collection and use of information in accordance with this policy.</p>
+
+            <hr>
+
+            <h2>1. Information Collection and Use</h2>
+
+            <p><strong>Rust UZ is built as a self-contained, offline-first learning platform.</strong></p>
+
+            <h3>1.1 Personal Data</h3>
+            <ul>
+                <li><strong>No Account Required:</strong> You do not need to create an account, register, or provide any personal identification information (such as your name, email address, phone number, or physical address).</li>
+                <li><strong>No Personal Data Collected:</strong> We do not collect, store, transmit, or monetize any personally identifiable information about you.</li>
+            </ul>
+
+            <h3>1.2 Local Storage (Room Database)</h3>
+            <ul>
+                <li><strong>Learning Progress:</strong> Your completed chapters, quiz scores, adventure island milestones, and bookmarked code snippets are stored locally on your device using an internal Room SQLite database (<code>AppDatabase</code>).</li>
+                <li><strong>User Control:</strong> This data remains strictly on your physical device and can be erased at any time by clearing the application's data in your Android system settings or by uninstalling the Application.</li>
+            </ul>
+
+            <h3>1.3 Gemini AI Integration</h3>
+            <ul>
+                <li><strong>Optional AI Tutor:</strong> If you use the interactive AI assistant for programming explanations or code analysis, queries are processed securely through Google's Gemini API.</li>
+                <li><strong>Credential Privacy:</strong> No personal profile metadata is attached to AI requests. API routing adheres strictly to Google Cloud security guidelines.</li>
+            </ul>
+
+            <hr>
+
+            <h2>2. Permissions</h2>
+
+            <p>The Application may request standard Android operating system permissions:</p>
+            <ul>
+                <li><strong>Internet Access (<code>android.permission.INTERNET</code>):</strong> Used solely to communicate with optional Gemini AI tutor services or check for curriculum updates.</li>
+            </ul>
+
+            <p>You can manage or revoke these permissions at any time through your device's settings menu.</p>
+
+            <hr>
+
+            <h2>3. Third-Party Services</h2>
+
+            <p>We may use reliable third-party libraries to maintain stability:</p>
+            <ul>
+                <li><strong>Google Play Services:</strong> Used for core Android runtime environment delivery.</li>
+                <li><strong>Google AI / Gemini API:</strong> Used to generate smart programming analogies.</li>
+            </ul>
+
+            <p>These third-party providers govern data processing under their own independent privacy terms.</p>
+
+            <hr>
+
+            <h2>4. Children's Privacy</h2>
+
+            <p>Our educational content is safe for learners of all ages. We do not knowingly collect personally identifiable information from children under 13 or anyone else. Since no personal data is collected, children are not exposed to data tracking risks.</p>
+
+            <hr>
+
+            <h2>5. Changes to This Privacy Policy</h2>
+
+            <p>We may update our Privacy Policy periodically. We advise you to review this page occasionally for revisions. Changes take effect immediately upon posting.</p>
+
+            <hr>
+
+            <h2>6. Contact Us</h2>
+
+            <p>If you have any questions, feedback, or suggestions about our Privacy Policy, please contact us:</p>
+            <ul>
+                <li><strong>Developer Email:</strong> kenjayevaruxsoraxon@gmail.com</li>
+            </ul>
+        </div>
+
+        <!-- Uzbek Section -->
+        <div id="uz" class="section">
+            <div class="badge">🦀 Oflayn Ta'limiy Dastur</div>
+            <h1>Maxfiylik Siyosati (Rust UZ)</h1>
+            <p class="last-updated"><strong>Oxirgi yangilangan sana:</strong> 28-iyun, 2026-yil</p>
+
+            <p>Ruxsoraxon ("biz", "bizning") kompaniyasi <strong>Rust UZ</strong> (RustForge) mobil ilovasini ("Ilova") taqdim etadi. Ushbu ilova Rust dasturlash tilini interaktiv darslar, qo'llanmalar, xotira boshqaruvi simulyatsiyalari (Ownership, Borrow Checker, Stack va Heap) hamda testlar orqali o'rganishga mo'ljallangan.</p>
+
+            <p>Ushbu maxfiylik siyosati ilovamiz ma'lumotlarni qanday qayta ishlashini tushuntiradi. Rust UZ ilovasidan foydalanish orqali siz ushbu siyosat shartlariga rozi bo'lasiz.</p>
+
+            <hr>
+
+            <h2>1. Ma'lumotlarni yig'ish va ulardan foydalanish</h2>
+
+            <p><strong>Rust UZ ilovasi to'liq oflayn (offline-first) tarzda ishlashga mo'ljallangan ta'limiy vositadir.</strong></p>
+
+            <h3>1.1 Shaxsiy ma'lumotlar</h3>
+            <ul>
+                <li><strong>Ro'yxatdan o'tish talab etilmaydi:</strong> Ilovadan foydalanish uchun hisob qaydnomasi ochish, ro'yxatdan o'tish yoki shaxsiy ma'lumotlarni (ism, elektron pochta, telefon raqami va h.k.) kiritish talab qilinmaydi.</li>
+                <li><strong>Shaxsiy ma'lumotlar yig'ilmaydi:</strong> Biz foydalanuvchilarning shaxsiy ma'lumotlarini to'plamaymiz, saqlamaymiz va uchinchi tomonlarga uzatmaymiz.</li>
+            </ul>
+
+            <h3>1.2 Mahalliy xotira (Room ma'lumotlar bazasi)</h3>
+            <ul>
+                <li><strong>O'zlashtirish darajasi:</strong> Sizning darslardagi jarayoningiz, test natijalaringiz, erishgan darajalaringiz va saqlab qo'yilgan kod namunangiz faqat o'z qurilmangizning ichki Room SQLite ma'lumotlar bazasida (<code>AppDatabase</code>) saqlanadi.</li>
+                <li><strong>Ma'lumotlarni nazorat qilish:</strong> Ushbu ma'lumotlar faqat sizning telefoningizda bo'ladi. Android tizim sozlamalari orqali ilova keshini tozalash yoki ilovani o'chirish orqali ularni istalgan vaqtda yo'q qilish mumkin.</li>
+            </ul>
+
+            <h3>1.3 Gemini AI integratsiyasi</h3>
+            <ul>
+                <li><strong>Sun'iy intellekt yordamchisi:</strong> Agar ilovadagi AI yordamchi funksiyalaridan foydalansangiz, yuborilgan savollar Google Gemini API protokollari orqali xavfsiz qayta ishlanadi. Hech qanday shaxsiy ma'lumot ushbu so'rovlarga qo'shilmaydi.</li>
+            </ul>
+
+            <hr>
+
+            <h2>2. Ruxsatnomalar (Permissions)</h2>
+
+            <p>Ilova faqat quyidagi standart ruxsatnomadan foydalanishi mumkin:</p>
+            <ul>
+                <li><strong>Internet ruxsati (<code>INTERNET</code>):</strong> Faqatgina Gemini AI yordamchisiga so'rov yuborish yoki o'quv dasturi yangilanishlarini tekshirish uchun ishlatiladi.</li>
+            </ul>
+
+            <p>Siz istalgan vaqtda qurilmangiz sozlamalari orqali ushbu ruxsatlarni o'chirib qo'yishingiz mumkin.</p>
+
+            <hr>
+
+            <h2>3. Uchinchi tomon xizmatlari</h2>
+
+            <p>Barqaror ishlashni ta'minlash uchun ishonchli kutubxonalardan foydalanamiz:</p>
+            <ul>
+                <li><strong>Google Play Services:</strong> Android tizim muhiti barqarorligi uchun.</li>
+                <li><strong>Google AI / Gemini API:</strong> Dasturlash tushunchalarini tushuntirib berish uchun.</li>
+            </ul>
+
+            <hr>
+
+            <h2>4. Bolalar maxfiyligi</h2>
+
+            <p>Bizning ta'limiy kontentimiz barcha yoshdagilar uchun xavfsizdir. Biz 13 yoshga to'lmagan bolalardan yoki boshqa foydalanuvchilardan shaxsiy ma'lumotlarni yig'maymiz.</p>
+
+            <hr>
+
+            <h2>5. Aloqa</h2>
+
+            <p>Maxfiylik siyosati bo'yicha savol yoki takliflaringiz bo'lsa, quyidagi manzilga yozishingiz mumkin:</p>
+            <ul>
+                <li><strong>Developer Email:</strong> kenjayevaruxsoraxon@gmail.com</li>
+            </ul>
+        </div>
+    </div>
+
+    <script>
+        function showLanguage(lang) {
+            document.getElementById('en').classList.remove('active');
+            document.getElementById('uz').classList.remove('active');
+            
+            document.getElementById('btn-en').classList.remove('active');
+            document.getElementById('btn-uz').classList.remove('active');
+            
+            document.getElementById(lang).classList.add('active');
+            
+            if (lang === 'en') {
+                document.getElementById('btn-en').classList.add('active');
+            } else {
+                document.getElementById('btn-uz').classList.add('active');
+            }
+        }
+    </script>
+</body>
+</html>
